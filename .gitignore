@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.csv
+*.tmp
+.venv/
+venv/
+.projectmem/
+.codegraph/
+.claude/
+.cursor/
+Thumbs.db
+desktop.ini
+.DS_Store
